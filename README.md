@@ -1,137 +1,133 @@
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=170&section=header&text=Mehul%20Raj&fontSize=38&fontColor=ffffff&fontAlignY=35" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:1e1b4b,100:312e81&height=120&section=header&text=Mehul%20Raj&fontSize=40&fontColor=ffffff&fontAlignY=50" width="100%" alt="Mehul Raj" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=24&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Competitive+Programmer+in+C%2B%2B;Codeforces+Specialist;Math+%26+Computing+%40+BIT+Mesra" />
-  </a>
+  <strong>Integrated M.Sc. Mathematics & Computing @ BIT Mesra</strong>
+  <br>
+  Python Backend Development · C++ · Data Structures & Algorithms
 </p>
 
-<h3 align="center">Full-Stack Developer | Competitive Programmer (C++)</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-SDE%20Roles%202026-brightgreen?style=for-the-badge" />
-</p>
-
----
-
-### 🚀 About Me
-- 🎓 Final-year Integrated M.Sc. (Mathematics & Computing) @ BIT Mesra
-- 💻 Full-stack developer — ships backend, frontend, tests, and CI end-to-end
-- 🧮 Competitive programmer in C++ — Codeforces Specialist
-- 🐍 Python for data/ML and scientific computing
-- 🎯 Preparing for SDE placement season 2026
-
----
-
-### 🔥 Achievements
-- 🥈 Codeforces **Specialist** — peak rating **1448**
-- 📈 **500+** DSA problems solved across LeetCode & Codeforces (**374+** on Codeforces alone)
-- 🔥 77-day consecutive Codeforces solving streak
-- 🏆 Goldman Sachs India Hackathon 2026 — solved a live drone-delivery routing/debugging challenge
-- 🏦 NatWest Code for Purpose Hackathon 2026 — built **FinPulse**, a financial health forecasting tool
-
----
-
-### 🛠️ Tech Stack
-
-#### 💻 Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-
-#### ⚙️ Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white)
-![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-433E38?style=for-the-badge)
-
-#### 🔬 ML & Scientific Computing
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge)
-
-#### 🗄️ Databases & Cloud
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Google Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-#### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-#### 📚 Core CS & Applied Math
-![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-00C853?style=for-the-badge)
-![OOP](https://img.shields.io/badge/OOP-007ACC?style=for-the-badge)
-![DBMS](https://img.shields.io/badge/DBMS-FF7043?style=for-the-badge)
-![Operations Research](https://img.shields.io/badge/Operations%20Research-6A1B9A?style=for-the-badge)
-![Stochastic Processes](https://img.shields.io/badge/Stochastic%20Processes-FF6F00?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-5C3EE8?style=for-the-badge)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="./profile/stats.svg" height="165" alt="Mehul's GitHub stats"/>
-  <img src="./profile/top-langs.svg" height="165" alt="Top Languages"/>
+  <a href="https://www.linkedin.com/in/mehul-raj-68615625a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/M3hul-raj"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://codeforces.com/profile/HeadHunter_735"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+  <a href="mailto:mehulraj735@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
 ---
 
-### 🚀 Projects
+## About
 
-#### 🌀 FractalVision Lab
-Full-stack dissertation project that computes fractal dimensions of natural patterns (leaves, coastlines) via the box-counting method — grew out of the dissertation *"Fractal Dimensions of Natural Patterns: A Case Study on Leaves and Coastlines."* FastAPI + OpenCV + SciPy backend, Next.js + D3 frontend, with a WASM-accelerated client-side fallback benchmarked against 5 known mathematical fractals. Ships Compare Mode, a Fractal Explorer, report export, and an interactive Coastline Paradox demo.
+I'm an Integrated M.Sc. student at BIT Mesra, focused on Python backend development and problem solving. I enjoy building reliable APIs, database-backed applications, and well-tested software systems.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-0EA5E9?style=for-the-badge)](https://fractalvision-frontend.vercel.app)
-[![Frontend Repo](https://img.shields.io/badge/Frontend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/M3hul-raj/fractalvision-frontend)
-[![Backend Repo](https://img.shields.io/badge/Backend%20Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/M3hul-raj/fractalvision-backend)
-
-![Frontend CI](https://img.shields.io/github/actions/workflow/status/M3hul-raj/fractalvision-frontend/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=Frontend%20CI)
-![Backend CI](https://img.shields.io/github/actions/workflow/status/M3hul-raj/fractalvision-backend/tests.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=Backend%20CI)
-
-#### 💰 ExpenseFlow
-Production-grade personal finance tracker — Flask + SQLAlchemy, PWA support, CSRF protection, rate-limited authentication, and a custom analytics dashboard.
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-0EA5E9?style=for-the-badge)](https://m3hulraj.pythonanywhere.com)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/M3hul-raj/ExpenseFlow)
-
-![CI](https://img.shields.io/github/actions/workflow/status/M3hul-raj/ExpenseFlow/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=CI)
-
-#### 🏦 FinPulse
-AI-powered financial health forecasting for retail banking segments, built for the NatWest Code for Purpose Hackathon 2026 — Holt-Winters smoothing + Gemini API driving population-level Financial Health Score forecasts, shipped as a Streamlit app.
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-0EA5E9?style=for-the-badge)](https://finpulse-natwest.onrender.com)
-[![Repo](https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/M3hul-raj/FinPulse-NatWest)
-
-![Tests](https://img.shields.io/github/actions/workflow/status/M3hul-raj/FinPulse-NatWest/tests.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=Tests)
+**Competitive Programming:** LeetCode Rating 1800+ ·  Specialist @Codeforces (Peak : 1448)
 
 ---
 
-### 📌 Currently
-Sharpening algorithmic problem-solving on LeetCode and gearing up for the 2026 SDE placement season.
+## Projects
+
+### <img src="https://raw.githubusercontent.com/M3hul-raj/expense-flow/main/static/icons/icon-192x192.png" width="28" height="28" align="center" alt="ExpenseFlow" /> [ExpenseFlow](https://github.com/M3hul-raj/expense-flow)
+
+A personal finance application built with Flask and SQLAlchemy, focused on accurate financial calculations and secure data management.
+
+- Exact-paise accounting and Alembic database migrations.
+- PostgreSQL 16 integration in CI; SQLite production deployment.
+- CSRF protection, rate-limited authentication, and 166 automated tests.
+
+**Python · Flask · SQLAlchemy · PostgreSQL · Alembic · Pytest**
+
+[Live Demo](https://m3hulraj.pythonanywhere.com) · [Source Code](https://github.com/M3hul-raj/expense-flow)
 
 ---
 
-### 🌐 Connect With Me
+### <img src="https://raw.githubusercontent.com/M3hul-raj/fractalvision-frontend/main/src/app/favicon.ico" width="28" height="28" align="center" alt="FractalVision" /> [FractalVision Lab](https://fractalvision-frontend.vercel.app)
+
+A scientific application for analysing fractal dimensions of natural patterns using the box-counting method, developed from my Mathematics dissertation work.
+
+- FastAPI backend with OpenCV image processing and SciPy regression.
+- C++ box-counting engine compiled to WebAssembly.
+- Interactive analysis, D3.js visualizations, and PDF reports.
+
+**Python · FastAPI · C++ · WebAssembly · OpenCV · SciPy · Next.js**
+
+[Live Demo](https://fractalvision-frontend.vercel.app) · [Frontend](https://github.com/M3hul-raj/fractalvision-frontend) · [Backend](https://github.com/M3hul-raj/fractalvision-backend)
+
+---
+
+### <img src="https://raw.githubusercontent.com/M3hul-raj/skip-safe/main/icon-192.png" width="28" height="28" align="center" alt="Skip Safe" /> [Skip Safe](https://github.com/M3hul-raj/skip-safe)
+
+An offline-first Progressive Web App that calculates attendance risk and helps students determine how many classes they can skip while maintaining the required attendance threshold.
+
+- Exception-based attendance tracking with per-subject skip allowances.
+- Handles holidays, cancellations, and extra classes.
+- Local data storage, offline support, and JSON export/import.
+
+**JavaScript · HTML · CSS · PWA · Service Workers**
+
+[Live App](https://m3hul-raj.github.io/skip-safe/) · [Source Code](https://github.com/M3hul-raj/skip-safe)
+
+<sub>Timetable configured for BIT Mesra Semester IX (MO-2026); update the schedule for another semester.</sub>
+
+---
+
+### [FinPulse](https://github.com/M3hul-raj/finpulse)
+
+A financial health and risk-intelligence dashboard developed for the NatWest Code for Purpose Hackathon 2026.
+
+- Financial Health Score calculation and 30-day Holt-Winters forecasting.
+- Anomaly detection and statistical model evaluation.
+- LLM-assisted intervention recommendations.
+- Dashboard covering 1,000 synthetic customers across eight segments.
+
+**Python · Flask · Statistical Modelling · Machine Learning · Gemini API · Groq**
+
+<sub>Uses synthetic data as a proof of concept; results do not establish findings about real customer behaviour.</sub>
+
+[Live Demo](https://finpulse-natwest.onrender.com) · [Source Code](https://github.com/M3hul-raj/finpulse)
+
+---
+
+
+## Development Stack
+
+**Languages**
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
+</p>
+
+**Backend & Web**
+
+<p>
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Jinja2-B41717?style=flat-square" alt="Jinja2" />
+</p>
+
+**Databases & Migrations**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Alembic-6B7280?style=flat-square" alt="Alembic" />
+</p>
+
+**Testing & Engineering Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mehul-raj-68615625a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://codeforces.com/profile/HeadHunter_735" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
-  </a>
-  <a href="mailto:mehulraj735@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <sub>Building practical software through engineering, algorithms, and mathematics.</sub>
 </p>
