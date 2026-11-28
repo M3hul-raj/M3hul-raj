@@ -34,7 +34,7 @@ A personal finance application built with Flask and SQLAlchemy, focused on accur
 
 - Exact-paise accounting and Alembic database migrations.
 - PostgreSQL 16 integration in CI; SQLite production deployment.
-- CSRF protection, rate-limited authentication, and 166 automated tests.
+- CSRF protection, rate-limited authentication, and 200+ automated tests.
 
 **Python · Flask · SQLAlchemy · PostgreSQL · Alembic · Pytest**
 
