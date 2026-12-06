@@ -32,8 +32,8 @@ I'm an Integrated M.Sc. student at BIT Mesra, focused on Python backend developm
 
 A personal finance application built with Flask and SQLAlchemy, focused on accurate financial calculations and secure data management.
 
-- Exact-paise accounting and Alembic database migrations.
-- PostgreSQL 16 integration in CI; SQLite production deployment.
+- Multi-format bank statement importer (CSV/XLSX/PDF) with staged review and exact-paise accounting.
+- Alembic database migrations; PostgreSQL 16 tested in CI, SQLite in production.
 - CSRF protection, rate-limited authentication, and 200+ automated tests.
 
 **Python · Flask · SQLAlchemy · PostgreSQL · Alembic · Pytest**
