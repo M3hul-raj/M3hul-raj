@@ -72,20 +72,19 @@ An offline-first Progressive Web App that calculates attendance risk and helps s
 
 ---
 
-### [FinPulse](https://github.com/M3hul-raj/finpulse)
+### <img src="https://raw.githubusercontent.com/M3hul-raj/finpulse/main/docs/logo.svg" width="28" height="28" align="absmiddle" alt="FinPulse" /> [FinPulse](https://github.com/M3hul-raj/finpulse)
 
-A financial health and risk-intelligence dashboard developed for the NatWest Code for Purpose Hackathon 2026.
+A retail banking segment risk forecasting and stress-testing dashboard covering 8 customer segments across 1,000 synthetic trajectories (730,000 daily rows).
 
-- Financial Health Score calculation and 30-day Holt-Winters forecasting.
-- Anomaly detection and statistical model evaluation.
-- LLM-assisted intervention recommendations.
-- Dashboard covering 1,000 synthetic customers across eight segments.
+- Leakage-audited ML evaluation (Year 1 → Year 2 split: 76.5% RF accuracy, 0.709 macro-F1; 0.846 ROC-AUC on forward 30-day decline).
+- 30-day seasonal damped Holt-Winters forecasting (m=30) beating Naive on 8/8 segments (+20.3% mean per-segment MAE) across 23-origin backtests.
+- Flask API with precomputed baseline cold start, single-flight LRU stress-shock cache, Gemini/Groq failover metadata, and 50 automated tests (CI + Docker).
 
-**Python · Flask · Statistical Modelling · Machine Learning · Gemini API · Groq**
-
-<sub>Uses synthetic data as a proof of concept; results do not establish findings about real customer behaviour.</sub>
+**Python · Flask · statsmodels · scikit-learn · Gemini API · Groq · Docker**
 
 [Live Demo](https://finpulse-natwest.onrender.com) · [Source Code](https://github.com/M3hul-raj/finpulse)
+
+<sub>Originally built for the NatWest Code for Purpose Hackathon 2026. Uses deterministic synthetic data (seed 42); results do not establish findings about real customer behaviour.</sub>
 
 ---
 
