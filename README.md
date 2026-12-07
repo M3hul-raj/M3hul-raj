@@ -44,15 +44,15 @@ A personal finance application built with Flask and SQLAlchemy, focused on accur
 
 ### <img src="https://raw.githubusercontent.com/M3hul-raj/fractalvision-frontend/main/src/app/favicon.ico" width="28" height="28" align="center" alt="FractalVision" /> [FractalVision Lab](https://fractalvision-frontend.vercel.app)
 
-A scientific application for analysing fractal dimensions of natural patterns using the box-counting method, developed from my Mathematics dissertation work.
+A scientific web app for measuring fractal dimensions of natural patterns using the box-counting method, built from my Mathematics dissertation.
 
-- FastAPI backend with OpenCV image processing and SciPy regression.
-- C++ box-counting engine compiled to WebAssembly.
-- Interactive analysis, D3.js visualizations, and PDF reports.
+- FastAPI + OpenCV/SciPy backend on Cloud Run with upload validation, rate limiting, PostgreSQL migrations, and 82 automated tests.
+- C++ box-counting engine compiled to WebAssembly (13 KB), running 1.67×–1.90× faster than JavaScript on 1024×1024 fractals.
+- 6 interactive modules with D3.js log-log charts, a 12-specimen Supabase gallery, and 2-page PDF reports.
 
-**Python · FastAPI · C++ · WebAssembly · OpenCV · SciPy · Next.js**
+**Python · FastAPI · C++ · WebAssembly · OpenCV · SciPy · Next.js · Supabase · Docker**
 
-[Live Demo](https://fractalvision-frontend.vercel.app) · [Frontend](https://github.com/M3hul-raj/fractalvision-frontend) · [Backend](https://github.com/M3hul-raj/fractalvision-backend)
+[Live Demo](https://fractalvision-frontend.vercel.app) · [API Docs](https://fractalvision-backend-43382945646.us-central1.run.app/docs) · [Frontend](https://github.com/M3hul-raj/fractalvision-frontend) · [Backend](https://github.com/M3hul-raj/fractalvision-backend)
 
 ---
 
